@@ -79,6 +79,8 @@ Se vincula el repositorio de GitHub a Railway.
 
 Se configuran las Variables de Entorno en el panel de Railway (imprescindible para el PORT y las API_KEYS).
 
+Link: https://laboratorio1multiplataforma-production.up.railway.app/home
+
 ## 👥 Autor
 Fabiola García Piana
 
